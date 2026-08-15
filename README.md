@@ -3,10 +3,19 @@
 A complete React + Vite MCQ assessment module designed to be embedded into a Talent AI website.
 
 ## Tech stack
-- React
-- Vite
-- Tailwind CSS v4
-- JavaScript
+
+* React
+* Vite
+* Tailwind CSS v4
+* JavaScript
+
+## Topics Covered
+
+* HTML
+* CSS
+* JavaScript
+* React.js
+* Tailwind CSS
 
 ## Run in Windows CMD
 
@@ -26,12 +35,33 @@ A complete React + Vite MCQ assessment module designed to be embedded into a Tal
 
 ## Project structure
 
-- `src/components/McqModule.jsx` — reusable MCQ component
-- `src/data/questions.js` — question data
-- `src/index.css` — Tailwind import only
-- `src/main.jsx` — app entry and UI
-- `vite.config.js` — Vite + Tailwind configuration
+* `index.css` — Tailwind CSS styling
+* `index.html` — main HTML entry point
+* `main.jsx` — React application entry point
+* `package.json` — project dependencies and scripts
+* `package-lock.json` — locked dependency versions
+* `vite.config.js` — Vite configuration
+* `README.md` — project documentation
 
-## For Talent AI integration
+## Talent AI Integration
 
-The assessment UI is kept as a React component so it can be moved into an existing Talent AI React project. In a larger project, keep `McqModule.jsx` and `questions.js` as separate modules and replace the local question array with API data when the backend endpoint is available.
+* React-based MCQ assessment interface
+* Interactive question and answer flow
+* Tailwind CSS-based user interface
+* Reusable frontend structure
+* Vite-based React project
+* Ready to be integrated into the Talent AI platform
+
+## Integration handover
+
+The senior/team can later connect:
+
+* Backend API
+* Real question data
+* Candidate/user details
+* Authentication
+* Timer
+* Result submission
+* Database
+
+The current application is intentionally frontend-only.
